@@ -1,4 +1,4 @@
-# Shalom! 🕵️‍♂️
+# Shalom! ❤️🫂
 
 I am James,
 
