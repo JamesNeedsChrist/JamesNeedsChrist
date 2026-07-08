@@ -1,16 +1,26 @@
-## Hi there 👋
+# Shalom! 🕵️‍♂️
 
-<!--
-**JamesNeedsChrist/JamesNeedsChrist** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am James,
 
-Here are some ideas to get you started:
+New to being hardworking, but to start is better than to stay!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+```shell-session
+Outside of coding and studying:
+1. Take some walks
+2. Watch movies / animes 
+3. Talk technical stuff or related to God! (as long that I am not exhausted already)
+
+Favorite Theme on App or Anime:
+1. Light
+2. Sports
+3. Romance (Occassionally)
+``` 
+### Weakness or strength:
+1. Only put all my efforts on one subject to learn with no boredom.
+   
+* `Pros - Can focus for weeks with genuine interest`  
+* `Cons - Start to dislike and give no focus on other subjects`
+
+![Showing Love](https://media.tenor.com/9q2hehDWaQYAAAAi/sending-love-cute.gif)
+
+<!-- IF YOU ARE READING THIS, JESUS CHRIST CAN SAVE YOU. --!>
